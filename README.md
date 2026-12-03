@@ -68,4 +68,13 @@ standalone builds and OFF when embedded. The example has text and SVG buttons.
 The first version is horizontal, with clipped contents and no overflow menu,
 customization dialog, draggable rows or command registry. Windows/MSVC Release
 contracts are validated locally; macOS/Linux require their hosted builds.
-See [development notes](docs/DEVELOPMENT.md). Licensed under LGPL 2.1; see [LICENSE](LICENSE).
+See [development notes](docs/DEVELOPMENT.md). Licensed under LGPL 2.0 + FLTK exception; see [LICENSE](LICENSE).
+
+## Project license
+
+Original project code is licensed under **LGPL-2.0-only WITH FLTK-exception**, matching
+FLTK's LGPL version 2 plus its exception. See [LICENSE](LICENSE) for the full
+grant and [licensing scope](docs/LICENSING.md) for third-party boundaries.
+
+fltk-toolbar is based in part on the work of the
+[FLTK project](https://www.fltk.org/).
