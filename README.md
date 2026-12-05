@@ -78,3 +78,9 @@ grant and [licensing scope](docs/LICENSING.md) for third-party boundaries.
 
 fltk-toolbar is based in part on the work of the
 [FLTK project](https://www.fltk.org/).
+
+## SVG menu icons (0.2.0)
+
+[Scoped native menu images](docs/MENU-ICONS.md) retain FLTK shortcuts, checkmarks,
+callbacks and original/custom caption labels. The adapter owns materialized SVG
+pixels during a popup; it restores captions before native menu cleanup.

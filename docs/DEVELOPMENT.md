@@ -76,3 +76,9 @@ The homepage and documentation header include a native HTML `details` dropdown
 before the theme button, linking to the other four library homepages. It uses
 ordinary links and works without JavaScript. Update both headers when the
 library list changes.
+
+## Native menu images
+
+MenuIcons borrows a fully constructed Fl_Menu_, owns SVG/multilabel resources for
+a synchronous popup, and restores original labels before cleanup. CSS and host
+command composition stay outside this library. See [contracts](MENU-ICONS.md).
